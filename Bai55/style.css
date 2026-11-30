@@ -1,0 +1,19 @@
+/* .child{
+    width: 10em;
+    height: 10em;
+    background-color: pink;
+}
+.parent{
+    font-size: 10px;
+} */
+
+.parent{
+    font-size: 10px;
+
+}
+
+.child{
+    font-size: 2em;
+    width: 2em;
+    height: 2em;
+}
