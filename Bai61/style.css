@@ -1,0 +1,14 @@
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+h1{
+    height: 120px;
+    background-color: blue;
+    line-height: 120px;
+}
+p{
+    font-weight: bold;
+    line-height: 1.5px;
+    line-height: 150%;
+}

@@ -1,0 +1,26 @@
+h1{
+    /* color: rgb(0,255,0); */
+
+    
+    /* RGB A */
+    /* color: rgba(255, 0, 0, 0.5);
+    background-color: aqua; */
+
+    color: #00ff;
+}
+
+.box{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    color:magenta;
+    background-color: currentColor;
+    outline: 5px solid red;
+}
+
+.box_child{
+    width: 50px;
+    height: 50px;
+    background-color: currentColor;
+    
+}

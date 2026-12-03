@@ -1,0 +1,11 @@
+p{
+    /* Khoảng cách giữa các từ */
+    /* letter-spacing: 20px; */
+
+    word-spacing: 5px;
+}
+
+.home{
+    text-align: center;
+    display: block;
+}

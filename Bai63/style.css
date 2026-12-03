@@ -1,0 +1,12 @@
+strong{
+    text-decoration: line-through;
+    text-decoration: overline;
+    
+}
+
+.line{
+    text-indent: 40px;
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: capitalize;
+}
