@@ -1,0 +1,12 @@
+h1{
+    width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+h2{
+    background-color:darkblue;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    -webkit-line-orient: vertical;
+    display: -webkit-inline-box;
+}
