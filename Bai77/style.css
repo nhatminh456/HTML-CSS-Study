@@ -1,0 +1,21 @@
+.box{
+    width: 200px;
+    height: 200px;
+    border: 50px dotted red;
+    padding: 50px;
+    background-color: blue;
+    background-image: url(./1.PNG);
+    /*  background-póition: vị trí bắt đầu đặt ảnh */
+    /* background-position: top right;
+    background-position: top left;
+    background-position: bottom left;
+    background-position: bottom right;
+    background-position: left;
+    background-position: right;
+    background-position: top;
+    background-position: center; */
+    background-position: 0 100%;
+    
+
+
+}

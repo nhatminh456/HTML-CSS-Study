@@ -1,0 +1,13 @@
+.box{
+    width: 400px;
+    height: 200px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyQnJB9ToAWK0H2CNz1TjywGkJI8XHnH3FaEZEKmISQA&s=10);
+    background-position: top left;
+    background-position: top right;
+    border: 10px solid blue;
+}
+
+img{
+    width: 60%;
+    margin-top: 50px;
+}
