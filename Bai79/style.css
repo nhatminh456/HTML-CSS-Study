@@ -1,0 +1,8 @@
+.box{
+    width: 200px;
+    height: 200px;
+    background: url(./bg/ava.png) center/cover;
+    clip-path: inset(20px);
+    clip-path: inset(20px 30px);
+    clip-path: inset(20px 40px 50px);
+}   

@@ -1,0 +1,8 @@
+.box{
+    width: 150px;
+    height: 150px;
+    margin: 100px;
+    background-color: pink;
+    box-shadow: 60px -16px;
+    box-shadow: inset 10px 0;
+}

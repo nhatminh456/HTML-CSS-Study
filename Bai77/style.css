@@ -14,8 +14,9 @@
     background-position: right;
     background-position: top;
     background-position: center; */
-    background-position: 0 100%;
+    /* background-position: 0 100%; */
+    background-size: contain;
+    background-size: cover;
     
-
 
 }
