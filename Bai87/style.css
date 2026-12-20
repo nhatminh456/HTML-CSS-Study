@@ -1,0 +1,25 @@
+.box{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.box1{
+    background: red;
+    
+}
+
+.box2{
+    background: pink;
+    position: relative;
+    /* left: 50px; */
+    /* right: 50px; */
+    top: 50px;
+
+}
+
+.box3{
+    background: palegreen;
+}

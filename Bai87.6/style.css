@@ -1,0 +1,15 @@
+h2{
+    background: yellow;
+    position: sticky;
+    top: 0;
+}
+
+.content{
+    background: rgb(193, 193, 160);
+    position: sticky;
+    top: 0;
+    width: 400px;
+    height: 400px;
+    overflow: auto;
+
+}

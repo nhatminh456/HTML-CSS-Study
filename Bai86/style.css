@@ -1,0 +1,40 @@
+/* html va root cho toan trang */
+:root{
+    --box-height: 100px;
+    --box-color: red;
+}
+.box1{
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-bottom: 10px;
+}
+.box2{
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-bottom: 10px;
+    font-size: var(--p_font-size);
+}
+.box3{
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-bottom: 10px;
+}
+.detail{
+    --p_font-size:30px;
+    font-size: 30px;
+    font-size: var(--p_font-size);
+}
+
+.detail span{
+    font-size: var(--p_font-size 30px);
+}
+
+.content{
+    --background-box: red;
+
+}
+
+.box4{
+    height: 100px;
+    background: var(--background-box, purple);
+}

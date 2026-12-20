@@ -1,0 +1,32 @@
+p::first-line{
+    color:red;
+
+}
+
+span{
+    display: block;
+}
+span::first-line{
+    color:blue;
+    background-color: yellow;
+}
+
+p::first-letter{
+    font-size: 40px;
+    background-color: aqua;
+}
+
+P::selection{
+    background-color: blueviolet;
+}
+
+li::marker{
+    font-size: 40px;
+}
+
+.box::before{
+    content: "Hello";
+}
+.box::after{
+    content: "HUHU";
+}

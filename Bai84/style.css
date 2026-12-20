@@ -1,0 +1,27 @@
+.box{
+    /* tạo biến đếm  */
+    counter-reset: section;
+    padding-left: 30px;
+    background-color: aqua;
+}
+h2{
+    /* Tăng biến đếm lên 1 */
+    counter-increment: section;
+    /* tạo biến đếm cho h3 */
+    counter-reset: sub-section;
+
+}
+h2::before{
+    content: "Phần" counter(section) ": ";
+color: blue;
+}
+
+h3{
+    /* tăng biến đếm lên 1  */
+    counter-increment: sub-section;
+}
+h3::before{ 
+
+    content: counter(section)"." counter(sub-section) " ";
+    
+}

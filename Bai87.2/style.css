@@ -1,0 +1,34 @@
+.box{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.header{
+    background: yellow;
+    position: relative;
+}
+.content{
+    position: relative;
+    background-color: cadetblue;
+    width: 400px;
+    margin: 40px;
+}
+.box1{
+    background: red;
+    
+}
+
+.box2{
+    background: pink;
+    position: relative;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+
+.box3{
+    background: palegreen;
+}
