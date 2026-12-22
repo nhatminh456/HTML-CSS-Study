@@ -1,0 +1,14 @@
+.box{
+    background-color: blue;
+    border: 1px solid black;
+   
+}
+
+
+.container{
+    display: flex;
+    background-color: cadetblue;
+    flex-direction: column-reverse;
+    /* flex-direction: row-reverse; */
+    align-items: flex-start;
+}

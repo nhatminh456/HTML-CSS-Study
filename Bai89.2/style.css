@@ -1,0 +1,14 @@
+*{
+    font-size: 1.5rem;
+}
+
+
+.container{
+    display:flex;
+    background-color: aquamarine;
+   justify-content: space-between;
+
+}
+.box{
+    background-color: blue;
+}
