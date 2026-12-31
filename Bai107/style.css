@@ -1,0 +1,13 @@
+.input:placeholder-shown{
+    background-color: cyan;
+
+}
+
+
+input:not(:placeholder-shown) {
+    background-color: yellow;
+}
+.login-form:focus-within{
+    background-color: cadetblue;
+}
+

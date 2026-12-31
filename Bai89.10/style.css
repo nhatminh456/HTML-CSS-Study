@@ -1,0 +1,21 @@
+.container{
+    height: 150px;
+    display: flex;
+    background-color: aqua;
+    flex-direction: column;
+}
+
+.box1{
+    background-color: blue;
+}
+.box2{
+    background-color: rgb(212, 217, 46);
+    
+}
+.box3{
+    background-color: rgb(228, 29, 152);
+
+}
+.box4{
+    background-color: rgb(255, 179, 0);
+}

@@ -1,0 +1,23 @@
+.box1{
+    background-color: chartreuse;
+}
+.box2{
+    background-color: aquamarine;
+}
+
+.box3 {
+    background-color: red;
+    order: 1;
+}
+
+.box4 {
+    background-color: blue;
+}
+.box{
+    flex-grow: 0;
+    flex-shrink: 1;
+
+}
+.container{
+    display: flex;
+}
